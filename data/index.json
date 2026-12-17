@@ -1,0 +1,21 @@
+{
+ "run_at": "2026-12-18T06:58+09:00",
+ "run_date": "2026-12-18",
+ "new_count": 154,
+ "total": 154,
+ "months": [
+  {
+   "month": "2026-12",
+   "count": 96,
+   "file": "items/2026-12.json"
+  },
+  {
+   "month": "2026-11",
+   "count": 58,
+   "file": "items/2026-11.json"
+  }
+ ],
+ "errors": [],
+ "patents_enabled": false,
+ "briefing": "briefings/2026-12-18.json"
+}

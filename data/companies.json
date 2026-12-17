@@ -1,0 +1,2024 @@
+[
+ {
+  "id": "c01",
+  "no": 1,
+  "name": "서원인텍",
+  "excel_name": "서원인텍",
+  "legal_name": "(주)서원인텍",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "093920",
+  "listed_text": "KOSDAQ 093920",
+  "hq": "경기 군포",
+  "overseas": "-",
+  "business": "휴대폰 부품(키패드, EMI), 고경도 투명 점착필름·폴더블 R&D",
+  "founded": "1983 (자료별 상이)",
+  "finance_note": "2025 매출 약 551억, 순이익 약 114억",
+  "homepage": "",
+  "sources": "thevc.kr/seowonintech",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 249863567820,
+     "prev": 252232034950,
+     "prev2": 231963239688,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 32649692728,
+     "prev": 32774186513,
+     "prev2": 27054690928,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 217213875092,
+     "prev": 219457848437,
+     "prev2": 204908548760,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 194904120443,
+     "prev": 223990808357,
+     "prev2": 250676113863,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 3433147237,
+     "prev": 9618779179,
+     "prev2": 12128659203,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 5531328093,
+     "prev": 17636165234,
+     "prev2": 14514188510,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c02",
+  "no": 2,
+  "name": "제이월드",
+  "excel_name": "제이월드",
+  "legal_name": "(주)제이월드",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차 / 사출사 타발 1차 / 백커버 타발 / PCB 2차 / 폴더블 2차 / OCA 2차(NITTO)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "-",
+  "business": "배터리 라벨·테이프, 고기능성 필름 (삼성 1차)",
+  "founded": "2004",
+  "finance_note": "2020 매출 996억, 영업이익 37억 (2021 옵트론텍 지분 35% 인수 추진)",
+  "homepage": "",
+  "sources": "thevc.kr/jworld; dealsite.co.kr/articles/74105",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c03",
+  "no": 3,
+  "name": "신성씨앤티",
+  "excel_name": "신성 / 신성C&T",
+  "legal_name": "(주)신성씨앤티",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차 / 사출사 타발 1차 / 백커버 타발 / SDC 직납 1차(2공장) / 폴더블 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "서울 금천구(가산)",
+  "overseas": "-",
+  "business": "방열시트 등 IT 기능성 소재·부품, 특수테이프 (2006 삼성 무선 협력사 등록)",
+  "founded": "1995 (2000 사명 변경)",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "thevc.kr/shinsungcnt",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c04",
+  "no": 4,
+  "name": "세나테크",
+  "excel_name": "세나테크",
+  "legal_name": "Sena Tech Co., Ltd. (베트남 법인)",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "베트남 박닌 Que Vo 산단",
+  "overseas": "베트남 법인",
+  "business": "전자부품·플라스틱 부품 (한국 100% 투자)",
+  "founded": "2011",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "emis.cn Sena Tech VN; panjiva",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c05",
+  "no": 5,
+  "name": "세경하이테크",
+  "excel_name": "세경하이테크 / 세경",
+  "legal_name": "(주)세경하이테크",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차 / OCA 2차(NITTO)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "148150",
+  "listed_text": "KOSDAQ 148150",
+  "hq": "경기 수원",
+  "overseas": "베트남 세경비나(박닌 꿰보 1공장, 옌퐁 2공장), 중국 동관",
+  "business": "광학필름(OCA·테이프), 사출(보호)필름, 데코필름",
+  "founded": "2006",
+  "finance_note": "해외 매출 비중 90% 이상",
+  "homepage": "",
+  "sources": "thevc.kr/segyunghitech; bacninh.gov.vn",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 346450278522,
+     "prev": 344987582774,
+     "prev2": 304280443576,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 111758175977,
+     "prev": 138281345528,
+     "prev2": 123675996154,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 234692102545,
+     "prev": 206706237246,
+     "prev2": 180604447422,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 277917111183,
+     "prev": 320333197014,
+     "prev2": 304477120594,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 1762505924,
+     "prev": 31495713182,
+     "prev2": 36183441126,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 47801871717,
+     "prev": 20550871189,
+     "prev2": 13635822813,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c06",
+  "no": 6,
+  "name": "나노테크",
+  "excel_name": "나노테크 / 나노",
+  "legal_name": "Nano Tech Co., Ltd. (베트남 법인)",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차 / 사출사 타발 1차 / OCA 2차(NITTO)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "베트남 박닌",
+  "overseas": "베트남 법인",
+  "business": "휴대폰용 테이프 부품, 점착 보호필름, 라벨 (삼성 베트남 직납)",
+  "founded": "2007",
+  "finance_note": "2022 매출 약 1.5조 VND",
+  "homepage": "",
+  "sources": "emis.cn Nano Tech VN",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c07",
+  "no": 7,
+  "name": "치요다 인테그레",
+  "excel_name": "치요다",
+  "legal_name": "Chiyoda Integre Co., Ltd. (千代田インテグレ)",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "도쿄증권거래소 6915",
+  "stock_code": "",
+  "listed_text": "도쿄증권거래소 6915",
+  "hq": "일본 도쿄",
+  "overseas": "베트남(Chiyoda Integre Vietnam), 중국, 멕시코 등",
+  "business": "폼·부직포·양면테이프 등 소프트 소재 정밀 가공",
+  "founded": "1955",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "sourceready.com; mexicoindustry.com 브로슈어",
+  "langs": [
+   "ja",
+   "en"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c08",
+  "no": 8,
+  "name": "씨엠에스(CMS)",
+  "excel_name": "CMS",
+  "legal_name": "(주)씨엠에스 (C.M.S Co., Ltd.)",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경기 군포",
+  "overseas": "CMS VINA(베트남 하노이), SSJ Advanced Materials(안성)",
+  "business": "컨버팅 테이프, 스플라이싱·이너 테이프, 보호필름, 인쇄·QR·보안 라벨 (반도체·자동차·IT기기)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://www.cmsbando.com/",
+  "sources": "https://www.cmsbando.com/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c09",
+  "no": 9,
+  "name": "유아이엘",
+  "excel_name": "UIL",
+  "legal_name": "(주)유아이엘",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "049520",
+  "listed_text": "KOSDAQ 049520",
+  "hq": "경기 파주",
+  "overseas": "베트남(2010), 인도, 중국",
+  "business": "휴대폰 키버튼·금속부품·방수/방열 부자재, 전장·전자담배 부품",
+  "founded": "1982",
+  "finance_note": "매출 약 527억(연도 미상)",
+  "homepage": "",
+  "sources": "thevc.kr/uil; 서울신문 2026.03.13",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 289601143202,
+     "prev": 280836275563,
+     "prev2": 227663904891,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 86633721068,
+     "prev": 82379523834,
+     "prev2": 68180325589,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 202967422134,
+     "prev": 198456751729,
+     "prev2": 159483579302,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 412263992426,
+     "prev": 424657577159,
+     "prev2": 332145486183,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 26354275450,
+     "prev": 21064136354,
+     "prev2": 8472833544,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 22493717133,
+     "prev": 29799362262,
+     "prev2": 11315635866,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c11",
+  "no": 11,
+  "name": "현정",
+  "excel_name": "현정",
+  "legal_name": "현정 (HYUN JUNG)",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차의 2차 타발",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "-",
+  "overseas": "-",
+  "business": "모바일·디스플레이·자동차·프린터용 부품 (타발)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://hyunjungkr.quv.kr/",
+  "sources": "https://hyunjungkr.quv.kr/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c14",
+  "no": 14,
+  "name": "티앤디테크",
+  "excel_name": "T&D",
+  "legal_name": "(주)티앤디테크",
+  "segment": "SCM",
+  "position": "무선 > 직납 1차의 2차 타발 / 액세서리 타발",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경기 수원 영통구",
+  "overseas": "-",
+  "business": "터치스크린·LCD·FPCB용 부품, 메탈시트, 에어벤트 (소재 가공)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://tdtech.co.kr/",
+  "sources": "http://tdtech.co.kr/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c15",
+  "no": 15,
+  "name": "인탑스",
+  "excel_name": "인탑스",
+  "legal_name": "(주)인탑스",
+  "segment": "SCM",
+  "position": "무선 > 비직납(사출사)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "049070",
+  "listed_text": "KOSDAQ 049070",
+  "hq": "경기 안양",
+  "overseas": "인탑스베트남(하노이, 지분 51%)",
+  "business": "IT기기·가전 외장부품(케이스) 사출, EMS·자동차부품·로봇 확대",
+  "founded": "-",
+  "finance_note": "2025 영업적자 약 113억(하노이 공장 수율), 동남아 매출 비중 약 70%",
+  "homepage": "",
+  "sources": "thevc.kr/intops; 증권 리포트(2026.08)",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 872555027424,
+     "prev": 900659954413,
+     "prev2": 859347521570,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 116193391318,
+     "prev": 128876387597,
+     "prev2": 110855666028,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 756361636106,
+     "prev": 771783566816,
+     "prev2": 748491855542,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 590781754867,
+     "prev": 614667194566,
+     "prev2": 577375550276,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": -11303532259,
+     "prev": 3784434686,
+     "prev2": 18305655096,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 8161179056,
+     "prev": 23389721015,
+     "prev2": 38442004663,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c16",
+  "no": 16,
+  "name": "모베이스",
+  "excel_name": "모베이스",
+  "legal_name": "(주)모베이스",
+  "segment": "SCM",
+  "position": "무선 > 비직납(사출사)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "101330",
+  "listed_text": "KOSDAQ 101330",
+  "hq": "-",
+  "overseas": "-",
+  "business": "삼성 휴대폰 케이스 → 자동차부품(모베이스전자) 확대, 휴대폰 비중 약 15.7%",
+  "founded": "-",
+  "finance_note": "연결매출 1조원대, 2026.12 썬스타 매각",
+  "homepage": "",
+  "sources": "ibtomato.com 20290 (2026.12.02)",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 1083137810538,
+     "prev": 1094257347637,
+     "prev2": 1019211300763,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 618384941946,
+     "prev": 641883297584,
+     "prev2": 613843321364,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 464752868592,
+     "prev": 452374050053,
+     "prev2": 405367979399,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 1371327433599,
+     "prev": 1301706118161,
+     "prev2": 1262831655164,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 41798202536,
+     "prev": 53329574430,
+     "prev2": 40278032257,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 21240680356,
+     "prev": 36809435555,
+     "prev2": 20439594740,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c17",
+  "no": 17,
+  "name": "삼광",
+  "excel_name": "삼광",
+  "legal_name": "(주)삼광",
+  "segment": "SCM",
+  "position": "무선 > 비직납(사출사)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경북 경산 진량읍",
+  "overseas": "삼광비나(베트남, 2018 준공)",
+  "business": "휴대폰·자동차·전자 플라스틱 사출 (1998 삼성 무선 협력사 등록)",
+  "founded": "2000 (법인 설립)",
+  "finance_note": "2024 매출 약 3,645억",
+  "homepage": "",
+  "sources": "jobplanet.co.kr 삼광",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c18",
+  "no": 18,
+  "name": "이랜텍",
+  "excel_name": "이렌텍",
+  "legal_name": "(주)이랜텍 (Elentec)",
+  "segment": "SCM",
+  "position": "무선 > 비직납(사출사)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "054210",
+  "listed_text": "KOSDAQ 054210",
+  "hq": "-",
+  "overseas": "베트남 하노이(2010), 호치민(2015), EVE(2017)",
+  "business": "휴대폰 케이스, 소형 배터리팩",
+  "founded": "1978 (삼일정공사)",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "thevc.kr/elentec; 증권 리포트(2026.08.10)",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 676158290491,
+     "prev": 579562156671,
+     "prev2": 561125235349,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 366845145325,
+     "prev": 293597492872,
+     "prev2": 287344238448,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 309313145166,
+     "prev": 285964663799,
+     "prev2": 273780996901,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 753160333079,
+     "prev": 556013945520,
+     "prev2": 751165179019,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 43166434159,
+     "prev": 16100992106,
+     "prev2": 30443364028,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 26654315861,
+     "prev": 354711509,
+     "prev2": 16695940666,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c21",
+  "no": 21,
+  "name": "VITALINK",
+  "excel_name": "VITALINK",
+  "legal_name": "维达力 Vitalink (중국 선전)",
+  "segment": "SCM",
+  "position": "무선 > 비직납(백커버)",
+  "region": "",
+  "nationality": "",
+  "status": "추정",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "중국 선전",
+  "overseas": "-",
+  "business": "스마트폰 커버글라스·백커버",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "-",
+  "langs": [
+   "zh",
+   "en"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c22",
+  "no": 22,
+  "name": "BIEL CRYSTAL",
+  "excel_name": "BIEL CRYSTAL",
+  "legal_name": "Biel Crystal Manufactory Ltd. (伯恩光学)",
+  "segment": "SCM",
+  "position": "무선 > 비직납(백커버)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "홍콩 / 중국 후이저우",
+  "overseas": "베트남 하이즈엉(2025 가동), 하이퐁 차량용 라인(2026 예정)",
+  "business": "스마트폰 커버글라스(애플 공급), 차량용 커버글라스·디스플레이 모듈",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "prnewswire.com Biel Crystal Vietnam",
+  "langs": [
+   "zh",
+   "en"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c23",
+  "no": 23,
+  "name": "캠시스",
+  "excel_name": "캠시스",
+  "legal_name": "(주)캠시스",
+  "segment": "SCM",
+  "position": "무선 > 캠모듈",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "050110",
+  "listed_text": "KOSDAQ 050110",
+  "hq": "-",
+  "overseas": "베트남 캠시스글로벌(구 캠시스비나)",
+  "business": "스마트폰 카메라모듈 (삼성 MX 1차), 바이오센서 모듈",
+  "founded": "-",
+  "finance_note": "2026 흑자전환 보도",
+  "homepage": "",
+  "sources": "mt.co.kr 2026.07.23; MTN 2023.12.11",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 250422161791,
+     "prev": 251078726364,
+     "prev2": 260595457496,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 195508507845,
+     "prev": 172212012364,
+     "prev2": 177488603353,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 54913653946,
+     "prev": 78866714000,
+     "prev2": 83106854143,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 489937482073,
+     "prev": 378186831557,
+     "prev2": 500586465075,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": -11268654368,
+     "prev": -11727524256,
+     "prev2": 7175758433,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": -18619931234,
+     "prev": -19617137827,
+     "prev2": -14072119246,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c24",
+  "no": 24,
+  "name": "나무가",
+  "excel_name": "나무가",
+  "legal_name": "(주)나무가",
+  "segment": "SCM",
+  "position": "무선 > 캠모듈",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "190510",
+  "listed_text": "KOSDAQ 190510",
+  "hq": "경기 성남",
+  "overseas": "베트남 법인",
+  "business": "스마트폰 카메라모듈, 3D 센싱 모듈",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "(검색 미노출, 공시로 검증 예정)",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 257388437426,
+     "prev": 264384745022,
+     "prev2": 205596137206,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 85674562749,
+     "prev": 97506321212,
+     "prev2": 58495197171,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 171713874677,
+     "prev": 166878423810,
+     "prev2": 147100940035,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 459879687266,
+     "prev": 450363058954,
+     "prev2": 365609176662,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 28185264560,
+     "prev": 20949015522,
+     "prev2": 22724926461,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 25114747653,
+     "prev": 26116091403,
+     "prev2": 23522307584,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c27",
+  "no": 27,
+  "name": "부전전자",
+  "excel_name": "부전",
+  "legal_name": "부전전자 (추정)",
+  "segment": "SCM",
+  "position": "무선 > 액세서리(버즈, 워치)",
+  "region": "",
+  "nationality": "",
+  "status": "추정",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "-",
+  "overseas": "-",
+  "business": "음향부품(리시버·스피커) 추정",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "-",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c28",
+  "no": 28,
+  "name": "알머스",
+  "excel_name": "알머스",
+  "legal_name": "(주)알머스",
+  "segment": "SCM",
+  "position": "무선 > 액세서리(버즈, 워치)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "충남 아산",
+  "overseas": "베트남 생산기지",
+  "business": "TWS 이어폰·스마트워치 사운드 부품 (삼성전자 공급)",
+  "founded": "1998",
+  "finance_note": "직원 약 83명",
+  "homepage": "",
+  "sources": "thevc.kr/almus; wanted.co.kr",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c30",
+  "no": 30,
+  "name": "비에이치",
+  "excel_name": "BH플렉스",
+  "legal_name": "(주)비에이치",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSPI",
+  "stock_code": "090460",
+  "listed_text": "KOSPI 090460",
+  "hq": "인천",
+  "overseas": "베트남 법인, 자회사 디케이티(베트남 공장 투자)",
+  "business": "FPCB(스마트폰·디스플레이), 전장(차량 무선충전)",
+  "founded": "-",
+  "finance_note": "2025 연결매출 약 1조 7,930억",
+  "homepage": "",
+  "sources": "증권 리포트(pstatic); ibtomato.com 14686",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 1370500771503,
+     "prev": 1319868751137,
+     "prev2": 1089361044645,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 579680300070,
+     "prev": 578970235782,
+     "prev2": 438800022718,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 790820471433,
+     "prev": 740898515355,
+     "prev2": 650561021927,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 1792660286542,
+     "prev": 1754441744291,
+     "prev2": 1591992250709,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 53978420775,
+     "prev": 87053422982,
+     "prev2": 84792055684,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 40648029171,
+     "prev": 77590055772,
+     "prev2": 84855132551,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c31",
+  "no": 31,
+  "name": "에스아이플렉스",
+  "excel_name": "SI플렉스",
+  "legal_name": "(주)에스아이플렉스",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "베트남 미확인",
+  "business": "카메라·디스플레이 FPCB, 모듈 조립까지 수직계열화",
+  "founded": "약 1988",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "jobplanet.co.kr 66096; thevc.kr/siflex",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c32",
+  "no": 32,
+  "name": "인터플렉스",
+  "excel_name": "인터",
+  "legal_name": "(주)인터플렉스",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSPI",
+  "stock_code": "051370",
+  "listed_text": "KOSPI 051370",
+  "hq": "경기 안산",
+  "overseas": "베트남 법인",
+  "business": "RFPCB, OLED용 FPCB (영풍그룹)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "alphasquare.co.kr 테마",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 401766268236,
+     "prev": 364851451998,
+     "prev2": 301491963359,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 83858680632,
+     "prev": 83072705978,
+     "prev2": 81009764747,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 317907587604,
+     "prev": 281778746020,
+     "prev2": 220482198612,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 467963733214,
+     "prev": 497466413203,
+     "prev2": 438157696595,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 28645809984,
+     "prev": 34370988669,
+     "prev2": 21645848892,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 32829635878,
+     "prev": 55126796494,
+     "prev2": 27320804010,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c33",
+  "no": 33,
+  "name": "뉴플렉스",
+  "excel_name": "뉴플렉스",
+  "legal_name": "(주)뉴플렉스",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "085670",
+  "listed_text": "KOSDAQ 085670",
+  "hq": "경기 안산",
+  "overseas": "베트남 법인",
+  "business": "FPCB",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "komachine.com newflextechnology",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 164466388543,
+     "prev": 166282690750,
+     "prev2": 162058968696,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 56057829584,
+     "prev": 64746084487,
+     "prev2": 88935086229,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 108408558959,
+     "prev": 101536606263,
+     "prev2": 73123882467,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 154135605019,
+     "prev": 175942140361,
+     "prev2": 195106479561,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 9232969756,
+     "prev": 14641487232,
+     "prev2": 10326596687,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 8799101802,
+     "prev": 16094565582,
+     "prev2": 6786904308,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c34",
+  "no": 34,
+  "name": "드림텍",
+  "excel_name": "드림텍",
+  "legal_name": "(주)드림텍",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSPI",
+  "stock_code": "192650",
+  "listed_text": "KOSPI 192650",
+  "hq": "경기 성남",
+  "overseas": "인도·베트남",
+  "business": "스마트폰 PBA 모듈, 바이오센서, 카메라모듈, 메모리 모듈(신규)",
+  "founded": "1998",
+  "finance_note": "2025 3Q 누적 매출 비중 IMC 46%, BHC 16%, CCM 38%",
+  "homepage": "",
+  "sources": "thevc.kr/dreamtech; 증권 리포트(2025.11.21)",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 863145953162,
+     "prev": 908140585192,
+     "prev2": 795335352391,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 378968077918,
+     "prev": 392978009734,
+     "prev2": 287299287687,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 484177875244,
+     "prev": 515162575458,
+     "prev2": 508036064704,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 1230621374284,
+     "prev": 1172680840825,
+     "prev2": 1030380773539,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 31373220604,
+     "prev": 23554274189,
+     "prev2": 34045564038,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 13246702211,
+     "prev": 12740382307,
+     "prev2": 26953357544,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c35",
+  "no": 35,
+  "name": "파트론",
+  "excel_name": "파트론",
+  "legal_name": "(주)파트론",
+  "segment": "SCM",
+  "position": "SDC > PCB 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "091700",
+  "listed_text": "KOSDAQ 091700",
+  "hq": "경기 화성",
+  "overseas": "베트남·인도",
+  "business": "카메라모듈, 센서, 안테나 등",
+  "founded": "2003",
+  "finance_note": "2025 매출 약 1.3조",
+  "homepage": "",
+  "sources": "thevc.kr/partron; newsis 2026.01.02",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 775103719248,
+     "prev": 743284395700,
+     "prev2": 651373408262,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 214851290688,
+     "prev": 187823738196,
+     "prev2": 145684637549,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 560252428560,
+     "prev": 555460657504,
+     "prev2": 505688770713,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 1349528006319,
+     "prev": 1486422074868,
+     "prev2": 1172405320789,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 44747741189,
+     "prev": 61707407735,
+     "prev2": 41681019126,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": 33095158558,
+     "prev": 55900926919,
+     "prev2": 30156905108,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c36",
+  "no": 36,
+  "name": "SY테크",
+  "excel_name": "SY테크",
+  "legal_name": "SY TECH (에스와이테크)",
+  "segment": "SCM",
+  "position": "SDC > PCB 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "글로벌 네트워크 보유",
+  "business": "산업용 테이프 형상가공(동박, 포론, 양·단면, 도전성, 열융착), 방수용 열융착 원단, 복합 적층 연배열 컨버팅",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://www.tapesytech.com/",
+  "sources": "http://www.tapesytech.com/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c37",
+  "no": 37,
+  "name": "GSR코리아",
+  "excel_name": "GSR",
+  "legal_name": "지에스알코리아(주) (GSR KOREA)",
+  "segment": "SCM",
+  "position": "SDC > PCB 2차 / 폴더블 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "글로벌 네트워크 보유",
+  "business": "컨버팅 사업 + 코팅 사업 (공정용·EMI·방수·방열·고정용·재작업용 테이프) ※ 코팅 보유로 대현 경쟁 성격 있음",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://www.e-gsr.com/",
+  "sources": "https://www.e-gsr.com/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c38",
+  "no": 38,
+  "name": "테크온",
+  "excel_name": "테크온",
+  "legal_name": "테크온 (TECH-ON)",
+  "segment": "SCM",
+  "position": "SDC > PCB 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "-",
+  "overseas": "-",
+  "business": "컨버팅(타발) — 홈페이지 보안 페이지로 상세 미확인",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://tech-on.kr/",
+  "sources": "http://tech-on.kr/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c40",
+  "no": 40,
+  "name": "AD플러스",
+  "excel_name": "AD플러스",
+  "legal_name": "ADPLUS Inc. (애드플러스)",
+  "segment": "SCM",
+  "position": "SDC > PCB 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "베트남 생산기지",
+  "business": "기능성 복합 테이프 가공, RFID/NFC 안테나 모듈, FPCB용 커버레이·접착시트",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "ees-europe.com adplus-inc",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c42",
+  "no": 42,
+  "name": "누리텍코리아",
+  "excel_name": "누리테크",
+  "legal_name": "(주)누리텍코리아",
+  "segment": "SCM",
+  "position": "SDC > PCB 2차",
+  "region": "",
+  "nationality": "",
+  "status": "추정",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경기 수원 권선구",
+  "overseas": "-",
+  "business": "휴대폰·LCD 부품용 점착 테이프류",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "ifactoryhub.com 핸드폰 공장 리스트",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c46",
+  "no": 46,
+  "name": "삼주비나",
+  "excel_name": "삼주",
+  "legal_name": "SAMJU VINA (삼주비나, 베트남)",
+  "segment": "SCM",
+  "position": "SDC > 직납 1차 / 폴더블 2차 / OCA 2차(3M)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "베트남",
+  "overseas": "베트남 법인",
+  "business": "디스플레이용 타발 (SDC 직납, 3M OCA 타발)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://www.facebook.com/samjuvina/",
+  "sources": "https://www.facebook.com/samjuvina/",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c47",
+  "no": 47,
+  "name": "CDL(智动力)",
+  "excel_name": "CDL",
+  "legal_name": "深圳市智动力精密技术股份有限公司 (Shenzhen China Dragon Precision Tech)",
+  "segment": "SCM",
+  "position": "SDC > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "선전증권거래소 300686",
+  "stock_code": "",
+  "listed_text": "선전증권거래소 300686",
+  "hq": "중국 선전",
+  "overseas": "베트남, 동관, 한국 자회사 / 직원 약 4,000명",
+  "business": "모바일·태블릿 기능성 부품(다이커팅), 구조 부품, 광학 부품",
+  "founded": "2004",
+  "finance_note": "-",
+  "homepage": "http://www.szcdl.com/",
+  "sources": "http://www.szcdl.com/",
+  "langs": [
+   "zh",
+   "en"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c48",
+  "no": 48,
+  "name": "동성테크",
+  "excel_name": "동성",
+  "legal_name": "(주)동성테크",
+  "segment": "SCM",
+  "position": "SDC > 직납 1차 / OCA 2차(3M)",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경기 화성 동탄산단",
+  "overseas": "-",
+  "business": "디스플레이용 정밀 타발(슬리팅·다단 타발·컷팅) 가공",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://www.dongsungtech.com/",
+  "sources": "http://www.dongsungtech.com/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c49",
+  "no": 49,
+  "name": "이에스디웍",
+  "excel_name": "ESD WORK",
+  "legal_name": "(주)이에스디웍 (ESD Work)",
+  "segment": "SCM",
+  "position": "SDC > 직납 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "경기 화성",
+  "overseas": "해외법인 있음",
+  "business": "정전기 방지·방열 소재 (전자·자동차·반도체·배터리)",
+  "founded": "1999",
+  "finance_note": "직원 약 180명",
+  "homepage": "",
+  "sources": "jobploy.kr esd-works; panjiva",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c50",
+  "no": 50,
+  "name": "파인엠텍",
+  "excel_name": "파인MS",
+  "legal_name": "(주)파인엠텍",
+  "segment": "SCM",
+  "position": "SDC > 폴더블 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "KOSDAQ",
+  "stock_code": "441270",
+  "listed_text": "KOSDAQ 441270",
+  "hq": "경기 안양",
+  "overseas": "-",
+  "business": "폴더블 내장 힌지(메탈 플레이트), 전장 부품",
+  "founded": "2022 (분할 신설)",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "thevc.kr/finem-tec; fnnews 2025.07.15",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 427360659854,
+     "prev": 333283538257,
+     "prev2": 289496588337,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 207687987764,
+     "prev": 169063027725,
+     "prev2": 115490895714,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 219672672090,
+     "prev": 164220510532,
+     "prev2": 174005692623,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 239121107842,
+     "prev": 382168522104,
+     "prev2": 380029515142,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": 1934808208,
+     "prev": -7910230586,
+     "prev2": 20333866781,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": -15444566019,
+     "prev": -15760559658,
+     "prev2": 10794348785,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c51",
+  "no": 51,
+  "name": "넥스플러스",
+  "excel_name": "넥스플러스",
+  "legal_name": "넥스플러스 (NEXPLUS)",
+  "segment": "SCM",
+  "position": "SDC > 폴더블 1차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "국내·미국·중국 사업장",
+  "business": "수소연료전지·전기차 배터리 부품, 모듈 부품 (폴더블 부품)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://nexplus.co.kr/",
+  "sources": "https://nexplus.co.kr/",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c53",
+  "no": 53,
+  "name": "예선테크",
+  "excel_name": "예선테크",
+  "legal_name": "(주)예선테크",
+  "segment": "SCM",
+  "position": "SDC > 폴더블 2차",
+  "region": "",
+  "nationality": "",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장(IR 자료 공개)",
+  "hq": "-",
+  "overseas": "-",
+  "business": "디스플레이용 기능성 점착소재: OLED 본딩테이프, 폼·가스켓 패드, 보호필름, 차량용 보호테이프",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "thevc.kr/yesuntech; irgo.co.kr",
+  "langs": [
+   "ko"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c55",
+  "no": 55,
+  "name": "DYT",
+  "excel_name": "DYT",
+  "legal_name": "DYT (동관 영우 계열)",
+  "segment": "경쟁사",
+  "position": "박닌(박장) · 중국계",
+  "region": "박닌(박장)",
+  "nationality": "중국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "베트남 박닌(박장) / 중국 동관",
+  "overseas": "공장 다수(중국·베트남)",
+  "business": "전자기기용 점착 테이프·필름 (디스플레이·모바일·태블릿·노트북·TV용)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://www.dyt-global.com/",
+  "sources": "http://www.dyt-global.com/",
+  "langs": [
+   "ko",
+   "zh",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c56",
+  "no": 56,
+  "name": "진양MTS",
+  "excel_name": "진양MTS",
+  "legal_name": "(주)진양엠티에스",
+  "segment": "경쟁사",
+  "position": "박닌(박장) · 한국계",
+  "region": "박닌(박장)",
+  "nationality": "한국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "본사 경기 화성 동탄 / 베트남 박닌(박장)",
+  "overseas": "베트남 법인",
+  "business": "차광·보호용 점착·초박막·무기재·PET·금속 테이프, 클린룸 코팅라인",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "chemknock.co.kr jymts",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c57",
+  "no": 57,
+  "name": "애니원",
+  "excel_name": "애니원",
+  "legal_name": "(주)애니원 / ANYONE VINA",
+  "segment": "경쟁사",
+  "position": "박닌 · 한국계",
+  "region": "박닌",
+  "nationality": "한국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "본사 충남 천안 / 베트남 박닌(2018 설립·가동)",
+  "overseas": "베트남 법인",
+  "business": "스마트폰 방수테이프, OLED 충격흡수 폼, 광학테이프, SDC OLED 보호필름(2020~)",
+  "founded": "2010",
+  "finance_note": "2025 매출 약 398억",
+  "homepage": "",
+  "sources": "jobkorea.co.kr 180089; incruit; bacninh.gov.vn",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c58",
+  "no": 58,
+  "name": "ICH CUBE",
+  "excel_name": "ICH CUBE",
+  "legal_name": "ICH CUBE VIETNAM (모회사 (주)아이씨에이치, KOSDAQ)",
+  "segment": "경쟁사",
+  "position": "박닌(박장) · 한국계",
+  "region": "박닌(박장)",
+  "nationality": "한국계",
+  "status": "확실",
+  "market": "KOSDAQ(모회사)",
+  "stock_code": "",
+  "listed_text": "모회사 KOSDAQ",
+  "hq": "모회사 경기 군포 / 베트남 박장 빈옌",
+  "overseas": "군포·화성·안산·베트남·인도",
+  "business": "모회사: IT용 점착테이프, EMI 가스켓, MFA 안테나, PE·PU 폼(삼성 폴더블)",
+  "founded": "2017 (베트남 법인)",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "thevc.kr/ich; mt.co.kr 2026.07.03",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": {
+   "year": 2025,
+   "unit": "KRW",
+   "accounts": {
+    "assets": {
+     "cur": 95000307242,
+     "prev": 110139977759,
+     "prev2": 119453404297,
+     "fs": "CFS"
+    },
+    "liabilities": {
+     "cur": 68275026352,
+     "prev": 66682227202,
+     "prev2": 64918811248,
+     "fs": "CFS"
+    },
+    "equity": {
+     "cur": 26725280890,
+     "prev": 43457750557,
+     "prev2": 54534593049,
+     "fs": "CFS"
+    },
+    "revenue": {
+     "cur": 46852015447,
+     "prev": 64567994093,
+     "prev2": 43192695143,
+     "fs": "CFS"
+    },
+    "op_income": {
+     "cur": -14492170343,
+     "prev": -3229834130,
+     "prev2": -10061095197,
+     "fs": "CFS"
+    },
+    "net_income": {
+     "cur": -24703783684,
+     "prev": -12840924349,
+     "prev2": -10646114847,
+     "fs": "CFS"
+    }
+   },
+   "source": "DART 사업보고서 주요계정"
+  },
+  "patents": null
+ },
+ {
+  "id": "c61",
+  "no": 61,
+  "name": "오성알에프",
+  "excel_name": "O SUNG",
+  "legal_name": "(주)오성알에프 (오성페이퍼 계열)",
+  "segment": "경쟁사",
+  "position": "박닌 · 한국계",
+  "region": "박닌",
+  "nationality": "한국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "베트남 박닌",
+  "business": "특수 산업용 테이프, 크린룸용 이형필름, 불소·대전·OCA 필름 ((F)PCB·모바일·자동차용)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "https://www.osungpaper.co.kr/osungrf/",
+  "sources": "https://www.osungpaper.co.kr/osungrf/",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c62",
+  "no": 62,
+  "name": "DING YI(东溢)",
+  "excel_name": "DING YI",
+  "legal_name": "Guangdong Dongyi New Materials Technology Co., Ltd. (广东东溢新材料)",
+  "segment": "경쟁사",
+  "position": "박닌 · 중국계",
+  "region": "박닌",
+  "nationality": "중국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "중국 광둥 중산",
+  "overseas": "베트남 박닌",
+  "business": "FPC·TP 소재, 패키징 소재, 칩 공정 소재, 광학·PEN·CPI 소재",
+  "founded": "2001",
+  "finance_note": "-",
+  "homepage": "https://www.dongyi.com.cn/",
+  "sources": "https://www.dongyi.com.cn/",
+  "langs": [
+   "zh",
+   "en",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c63",
+  "no": 63,
+  "name": "SN HITEC",
+  "excel_name": "SN HITEC",
+  "legal_name": "SN HITEC VINA Co., Ltd.",
+  "segment": "경쟁사",
+  "position": "박닌 · 한국계",
+  "region": "박닌",
+  "nationality": "한국계",
+  "status": "추정",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "-",
+  "hq": "베트남 박닌",
+  "overseas": "-",
+  "business": "데코필름, 이형(비점착) 필름 롤, 아크릴 수지 (무역 데이터 기준)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "en.52wmb.com supplier 69377584",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c65",
+  "no": 65,
+  "name": "ESD KOREA",
+  "excel_name": "ESD KOREA",
+  "legal_name": "(주)이에스디코리아 (추정)",
+  "segment": "경쟁사",
+  "position": "박닌 · 한국계",
+  "region": "박닌",
+  "nationality": "한국계",
+  "status": "추정",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "본사 경남 김해 / 베트남 박닌",
+  "overseas": "-",
+  "business": "산업용 점착테이프 (1982 유리섬유 테이프 국산화)",
+  "founded": "1987",
+  "finance_note": "-",
+  "homepage": "",
+  "sources": "jobploy.kr esd-korea; incruit 19735440",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c66",
+  "no": 66,
+  "name": "운경전자(Yunqi)",
+  "excel_name": "운경전자",
+  "legal_name": "Suzhou Yunqi Adhesive Products Co., Ltd. (苏州运淇)",
+  "segment": "경쟁사",
+  "position": "박닌 · 중국계",
+  "region": "박닌",
+  "nationality": "중국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "중국 쑤저우(생산)",
+  "overseas": "베트남 박닌(창고)",
+  "business": "산업용 테이프, 양면테이프, 핫멜트 접착필름, 내열 절연 테이프",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://www.yunqitape.com/",
+  "sources": "http://www.yunqitape.com/",
+  "langs": [
+   "zh",
+   "en",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ },
+ {
+  "id": "c70",
+  "no": 70,
+  "name": "켐코스",
+  "excel_name": "캠코스",
+  "legal_name": "(주)켐코스 (CHEMCOS)",
+  "segment": "경쟁사",
+  "position": "빈푹 · 한국계",
+  "region": "빈푹",
+  "nationality": "한국계",
+  "status": "확실",
+  "market": "",
+  "stock_code": "",
+  "listed_text": "비상장",
+  "hq": "-",
+  "overseas": "베트남 빈푹",
+  "business": "스마트폰·디스플레이 고기능성 필름, 특수테이프, 코팅 솔루션 (모바일·TV·반도체·차량)",
+  "founded": "-",
+  "finance_note": "-",
+  "homepage": "http://www.chemcos.com/",
+  "sources": "http://www.chemcos.com/",
+  "langs": [
+   "ko",
+   "vi"
+  ],
+  "dart_corp_code": "",
+  "finance": null,
+  "patents": null
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "types": [
+  {
+   "id": "disclosure",
+   "label": "공시"
+  },
+  {
+   "id": "report",
+   "label": "리포트"
+  },
+  {
+   "id": "earnings",
+   "label": "실적"
+  },
+  {
+   "id": "order",
+   "label": "수주"
+  },
+  {
+   "id": "invest",
+   "label": "증설·투자"
+  },
+  {
+   "id": "patent",
+   "label": "특허"
+  },
+  {
+   "id": "people",
+   "label": "인사·기타"
+  }
+ ],
+ "display_default_days": 90,
+ "site_title": "STV Magazine"
+}

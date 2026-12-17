@@ -1,0 +1,216 @@
+{
+ "note": "왼쪽 업체 트리 구조. 원본: 삼성 타발사 분포 정리_2507.xlsx, 경쟁사 리스트.xlsx (제외 업체 반영). 한 업체가 여러 위치에 나올 수 있음.",
+ "sections": [
+  {
+   "id": "mx",
+   "title": "무선 (MX)",
+   "groups": [
+    {
+     "id": "mx-direct",
+     "title": "직납 1차 벤더",
+     "companies": [
+      "c01",
+      "c02",
+      "c03",
+      "c04",
+      "c05",
+      "c06",
+      "c07",
+      "c08",
+      "c09"
+     ],
+     "children": [
+      {
+       "id": "mx-direct-2",
+       "title": "2차 타발",
+       "companies": [
+        "c11",
+        "c14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mx-injection",
+     "title": "비직납 · 사출사",
+     "companies": [
+      "c15",
+      "c16",
+      "c17",
+      "c18"
+     ],
+     "children": [
+      {
+       "id": "mx-injection-die",
+       "title": "타발 1차",
+       "companies": [
+        "c02",
+        "c06",
+        "c03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mx-backcover",
+     "title": "비직납 · 백커버",
+     "companies": [
+      "c21",
+      "c22"
+     ],
+     "children": [
+      {
+       "id": "mx-backcover-die",
+       "title": "타발",
+       "companies": [
+        "c02",
+        "c03"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mx-camera",
+     "title": "카메라 모듈",
+     "companies": [
+      "c23",
+      "c24"
+     ]
+    },
+    {
+     "id": "mx-acc",
+     "title": "액세서리 (버즈 · 워치)",
+     "companies": [
+      "c27",
+      "c28"
+     ],
+     "children": [
+      {
+       "id": "mx-acc-die",
+       "title": "타발",
+       "companies": [
+        "c14"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sdc",
+   "title": "SDC (디스플레이)",
+   "groups": [
+    {
+     "id": "sdc-pcb",
+     "title": "PCB 1차 벤더",
+     "companies": [
+      "c30",
+      "c31",
+      "c32",
+      "c33",
+      "c34",
+      "c35"
+     ],
+     "children": [
+      {
+       "id": "sdc-pcb-2",
+       "title": "PCB 2차",
+       "companies": [
+        "c36",
+        "c37",
+        "c38",
+        "c40",
+        "c02",
+        "c42"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sdc-direct",
+     "title": "직납 1차 벤더",
+     "companies": [
+      "c03",
+      "c46",
+      "c47",
+      "c48",
+      "c49"
+     ]
+    },
+    {
+     "id": "sdc-foldable",
+     "title": "폴더블 1차 벤더",
+     "companies": [
+      "c50",
+      "c51"
+     ],
+     "children": [
+      {
+       "id": "sdc-foldable-2",
+       "title": "폴더블 2차",
+       "companies": [
+        "c46",
+        "c03",
+        "c02",
+        "c37",
+        "c53"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sdc-oca",
+     "title": "OCA 2차 (타발)",
+     "companies": [],
+     "children": [
+      {
+       "id": "sdc-oca-3m",
+       "title": "3M 계열",
+       "companies": [
+        "c48",
+        "c46"
+       ]
+      },
+      {
+       "id": "sdc-oca-nitto",
+       "title": "NITTO 계열",
+       "companies": [
+        "c05",
+        "c06",
+        "c02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comp",
+   "title": "경쟁사 (베트남)",
+   "groups": [
+    {
+     "id": "comp-bacninh",
+     "title": "박닌 · 박장",
+     "companies": [
+      "c55",
+      "c56",
+      "c57",
+      "c58",
+      "c61",
+      "c62",
+      "c63",
+      "c65",
+      "c66"
+     ]
+    },
+    {
+     "id": "comp-vinhphuc",
+     "title": "빈푹",
+     "companies": [
+      "c70"
+     ]
+    }
+   ]
+  }
+ ]
+}
