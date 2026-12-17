@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>STV Magazine</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <button class="icon-btn only-mobile" id="btnMenu" aria-label="업체 목록">☰</button>
+    <div class="brand">
+      <div class="logo">STV</div>
+      <div><b>STV Magazine</b><span>삼성 공급망 · 경쟁사 뉴스 · 공시</span></div>
+    </div>
+    <label class="search">
+      <span class="search-ico">⌕</span>
+      <input id="q" type="search" placeholder="뉴스 · 공시 · 리포트 전체 검색" autocomplete="off">
+      <kbd class="only-desktop">Ctrl K</kbd>
+    </label>
+    <div class="top-right">
+      <div class="sync" id="sync"><i></i><span>불러오는 중…</span></div>
+      <button class="btn only-desktop" id="btnExport">⤓ 엑셀 내보내기</button>
+    </div>
+  </header>
+
+  <div class="main">
+    <aside class="side" id="side"></aside>
+    <div class="scrim" id="scrim"></div>
+
+    <section class="feed" id="feed">
+      <div class="fhead">
+        <h2 id="feedTitle">전체 피드</h2>
+        <div class="fsub" id="feedSub"></div>
+        <div id="briefing"></div>
+        <div class="tabs" id="tabs"></div>
+      </div>
+      <div class="filters">
+        <div class="chips" id="chips"></div>
+        <div class="filter-right">
+          <select id="period" class="dd" aria-label="기간">
+            <option value="3">최근 3일</option>
+            <option value="7">최근 1주</option>
+            <option value="30">최근 1개월</option>
+            <option value="90" selected>최근 90일</option>
+            <option value="0">전체 기간</option>
+          </select>
+          <select id="sort" class="dd" aria-label="정렬">
+            <option value="new">최신순</option>
+            <option value="company">업체명순</option>
+          </select>
+          <button class="btn only-mobile small" id="btnExportM">⤓</button>
+        </div>
+      </div>
+      <div class="list" id="list"></div>
+    </section>
+
+    <section class="detail" id="detail">
+      <div class="detail-empty">왼쪽 목록에서 소식을 선택하세요.</div>
+    </section>
+  </div>
+
+  <footer class="foot" id="foot"></footer>
+</div>
+<script src="xlsx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
