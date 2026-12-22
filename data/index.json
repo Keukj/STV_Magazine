@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-22T07:00+09:00",
- "run_date": "2026-12-22",
- "new_count": 4,
- "total": 163,
+ "run_at": "2026-12-23T07:01+09:00",
+ "run_date": "2026-12-23",
+ "new_count": 5,
+ "total": 168,
  "months": [
   {
    "month": "2026-12",
-   "count": 105,
+   "count": 110,
    "file": "items/2026-12.json"
   },
   {
@@ -15,9 +15,7 @@
    "file": "items/2026-11.json"
   }
  ],
- "errors": [
-  "뉴스 치요다 인테그레(en)"
- ],
+ "errors": [],
  "patents_enabled": false,
- "briefing": "briefings/2026-12-22.json"
+ "briefing": "briefings/2026-12-23.json"
 }
