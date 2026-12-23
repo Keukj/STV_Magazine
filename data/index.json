@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-23T18:28+09:00",
- "run_date": "2026-12-23",
- "new_count": 1,
- "total": 169,
+ "run_at": "2026-12-24T07:01+09:00",
+ "run_date": "2026-12-24",
+ "new_count": 2,
+ "total": 171,
  "months": [
   {
    "month": "2026-12",
-   "count": 111,
+   "count": 113,
    "file": "items/2026-12.json"
   },
   {
@@ -17,5 +17,5 @@
  ],
  "errors": [],
  "patents_enabled": false,
- "briefing": "briefings/2026-12-23.json"
+ "briefing": "briefings/2026-12-24.json"
 }
