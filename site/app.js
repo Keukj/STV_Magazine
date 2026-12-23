@@ -1,4 +1,4 @@
-/* STV Magazine 화면 */
+/* DAILY ST 화면 */
 'use strict';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -297,7 +297,7 @@ function renderDetail() {
       <div class="box"><h4>관련 업체</h4><div class="chiprow">${it.company_ids.map(c => `<button class="chip ${coId === c ? 'on' : ''}" data-act="card" data-id="${c}">${esc(coName(c))}</button>`).join('')}</div></div>
       ${(it.related || []).length ? `<div class="box"><h4>같은 소식을 다룬 다른 기사 ${(it.related || []).length}건</h4><div class="rel">
         ${it.related.map(r => `<a href="${esc(r.link)}" target="_blank" rel="noopener noreferrer"><span>${esc(r.title)}</span><span style="white-space:nowrap">${esc(r.source)} · ${r.published.slice(5, 10).replace('-', '/')}</span></a>`).join('')}</div></div>` : ''}
-      <div class="note" style="margin-top:22px">STV Magazine은 제목·매체·링크만 제공합니다. 기사 본문은 원문 매체에서 확인하세요.${it.type_source === 'ai' ? ' 유형은 AI가 분류했습니다.' : ''}</div>
+      <div class="note" style="margin-top:22px">DAILY ST는 제목·매체·링크만 제공합니다. 기사 본문은 원문 매체에서 확인하세요.${it.type_source === 'ai' ? ' 유형은 AI가 분류했습니다.' : ''}</div>
     </div>`;
   }
   el.innerHTML = h;
@@ -340,9 +340,9 @@ function exportXlsx() {
       S.typeLabel[it.type] || '', it.title, it.lang !== 'ko' ? it.title_orig : '', it.source,
       { text: '열기', url: it.link }, (it.related || []).length + 1, isNew(it) ? 'Y' : '']);
   }
-  const blob = MiniXLSX.build(rows, { sheetName: 'STV Magazine', widths: [11, 6, 18, 8, 9, 70, 40, 16, 8, 9, 5] });
+  const blob = MiniXLSX.build(rows, { sheetName: 'DAILY ST', widths: [11, 6, 18, 8, 9, 70, 40, 16, 8, 9, 5] });
   const name = viewTitle().replace(/[\\/:*?"<>|›]/g, '_').replace(/\s+/g, '');
-  MiniXLSX.download(blob, `STV_${name}_${S.index.run_date}.xlsx`);
+  MiniXLSX.download(blob, `DAILY_ST_${name}_${S.index.run_date}.xlsx`);
   toast(`${S.filtered.length.toLocaleString()}건을 엑셀로 내보냈습니다`);
 }
 
