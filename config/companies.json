@@ -1864,24 +1864,24 @@
     {
         "id":  "c58",
         "no":  58,
-        "name":  "ICH CUBE",
+        "name":  "ICH (아이씨에이치)",
         "excel_name":  "ICH CUBE",
-        "legal_name":  "ICH CUBE VIETNAM (모회사 (주)아이씨에이치, KOSDAQ)",
+        "legal_name":  "(주)아이씨에이치 / 베트남 법인 ICH CUBE VIETNAM",
         "segment":  "경쟁사",
         "position":  "박닌(박장) · 한국계",
         "region":  "박닌(박장)",
         "nationality":  "한국계",
         "status":  "확실",
-        "market":  "KOSDAQ(모회사)",
-        "stock_code":  "",
-        "listed_text":  "모회사 KOSDAQ",
-        "hq":  "모회사 경기 군포 / 베트남 박장 빈옌",
-        "overseas":  "군포·화성·안산·베트남·인도",
-        "business":  "모회사: IT용 점착테이프, EMI 가스켓, MFA 안테나, PE·PU 폼(삼성 폴더블)",
-        "founded":  "2017 (베트남 법인)",
+        "market":  "KOSDAQ",
+        "stock_code":  "368600",
+        "listed_text":  "KOSDAQ 368600",
+        "hq":  "본사 경기 군포 (당정동)",
+        "overseas":  "베트남 박닌(박장) ICH CUBE VIETNAM(2017) · 인도 CH Component · 국내 화성·안산",
+        "business":  "IT용 아크릴 점착테이프, 실리콘 보호필름, MFA(필름형 안테나), PU·아크릴 폼, EMI 가스켓·도전성 테이프, 방열 소재",
+        "founded":  "2012 (베트남 법인 2017)",
         "finance_note":  "-",
-        "homepage":  "",
-        "sources":  "thevc.kr/ich; mt.co.kr 2026.07.03",
+        "homepage":  "https://www.ch-ich.com",
+        "sources":  "ch-ich.com; thevc.kr/ich; mt.co.kr 2026.07.03",
         "note":  "-",
         "keywords":  {
                          "queries":  [
@@ -1899,7 +1899,7 @@
                       "ko",
                       "vi"
                   ],
-        "dart_corp_code":  "",
+        "dart_corp_code":  "01302853",
         "dart_names":  [
                            "아이씨에이치"
                        ]
