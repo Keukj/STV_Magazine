@@ -1,0 +1,2196 @@
+[
+    {
+        "id":  "c01",
+        "no":  1,
+        "name":  "서원인텍",
+        "excel_name":  "서원인텍",
+        "legal_name":  "(주)서원인텍",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "093920",
+        "listed_text":  "KOSDAQ 093920",
+        "hq":  "경기 군포",
+        "overseas":  "-",
+        "business":  "휴대폰 부품(키패드, EMI), 고경도 투명 점착필름·폴더블 R\u0026D",
+        "founded":  "1983 (자료별 상이)",
+        "finance_note":  "2025 매출 약 551억, 순이익 약 114억",
+        "homepage":  "",
+        "sources":  "thevc.kr/seowonintech",
+        "note":  "설립연도 DART로 검증 예정",
+        "keywords":  {
+                         "queries":  [
+                                         "서원인텍"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c02",
+        "no":  2,
+        "name":  "제이월드",
+        "excel_name":  "제이월드",
+        "legal_name":  "(주)제이월드",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차 / 사출사 타발 1차 / 백커버 타발 / PCB 2차 / 폴더블 2차 / OCA 2차(NITTO)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "배터리 라벨·테이프, 고기능성 필름 (삼성 1차)",
+        "founded":  "2004",
+        "finance_note":  "2020 매출 996억, 영업이익 37억 (2021 옵트론텍 지분 35% 인수 추진)",
+        "homepage":  "",
+        "sources":  "thevc.kr/jworld; dealsite.co.kr/articles/74105",
+        "note":  "본사 소재지 확인 예정",
+        "keywords":  {
+                         "queries":  [
+                                         "제이월드"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "필름",
+                                         "라벨",
+                                         "배터리",
+                                         "삼성",
+                                         "옵트론텍"
+                                     ],
+                         "exclude":  [
+                                         "제이월드컵",
+                                         "J월드"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c03",
+        "no":  3,
+        "name":  "신성씨앤티",
+        "excel_name":  "신성 / 신성C\u0026T",
+        "legal_name":  "(주)신성씨앤티",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차 / 사출사 타발 1차 / 백커버 타발 / SDC 직납 1차(2공장) / 폴더블 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "서울 금천구(가산)",
+        "overseas":  "-",
+        "business":  "방열시트 등 IT 기능성 소재·부품, 특수테이프 (2006 삼성 무선 협력사 등록)",
+        "founded":  "1995 (2000 사명 변경)",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "thevc.kr/shinsungcnt",
+        "note":  "엑셀의 \"신성\", \"신성(2공장)\", \"신성C\u0026T\"를 동일 법인으로 처리",
+        "keywords":  {
+                         "queries":  [
+                                         "신성씨앤티",
+                                         "신성C\u0026T"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c04",
+        "no":  4,
+        "name":  "세나테크",
+        "excel_name":  "세나테크",
+        "legal_name":  "Sena Tech Co., Ltd. (베트남 법인)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "베트남 박닌 Que Vo 산단",
+        "overseas":  "베트남 법인",
+        "business":  "전자부품·플라스틱 부품 (한국 100% 투자)",
+        "founded":  "2011",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "emis.cn Sena Tech VN; panjiva",
+        "note":  "한국계 베트남 단독 법인 (한국 본사 없음, 사용자 확인)",
+        "keywords":  {
+                         "queries":  [
+                                         "세나테크",
+                                         "Sena Tech Vina"
+                                     ],
+                         "require":  [
+                                         "박닌",
+                                         "베트남",
+                                         "부품",
+                                         "삼성"
+                                     ],
+                         "exclude":  [
+                                         "세나테크놀로지",
+                                         "블루투스 헬멧"
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c05",
+        "no":  5,
+        "name":  "세경하이테크",
+        "excel_name":  "세경하이테크 / 세경",
+        "legal_name":  "(주)세경하이테크",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차 / OCA 2차(NITTO)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "148150",
+        "listed_text":  "KOSDAQ 148150",
+        "hq":  "경기 수원",
+        "overseas":  "베트남 세경비나(박닌 꿰보 1공장, 옌퐁 2공장), 중국 동관",
+        "business":  "광학필름(OCA·테이프), 사출(보호)필름, 데코필름",
+        "founded":  "2006",
+        "finance_note":  "해외 매출 비중 90% 이상",
+        "homepage":  "",
+        "sources":  "thevc.kr/segyunghitech; bacninh.gov.vn",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "세경하이테크",
+                                         "Segyung Vina"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c06",
+        "no":  6,
+        "name":  "나노테크",
+        "excel_name":  "나노테크 / 나노",
+        "legal_name":  "Nano Tech Co., Ltd. (베트남 법인)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차 / 사출사 타발 1차 / OCA 2차(NITTO)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "베트남 박닌",
+        "overseas":  "베트남 법인",
+        "business":  "휴대폰용 테이프 부품, 점착 보호필름, 라벨 (삼성 베트남 직납)",
+        "founded":  "2007",
+        "finance_note":  "2022 매출 약 1.5조 VND",
+        "homepage":  "",
+        "sources":  "emis.cn Nano Tech VN",
+        "note":  "한국계 베트남 단독 법인 (한국 본사 없음, 사용자 확인)",
+        "keywords":  {
+                         "queries":  [
+                                         "나노테크"
+                                     ],
+                         "require":  [
+                                         "삼성",
+                                         "휴대폰",
+                                         "테이프",
+                                         "베트남",
+                                         "박닌"
+                                     ],
+                         "exclude":  [
+                                         "나노테크놀로지",
+                                         "나노기술"
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c07",
+        "no":  7,
+        "name":  "치요다 인테그레",
+        "excel_name":  "치요다",
+        "legal_name":  "Chiyoda Integre Co., Ltd. (千代田インテグレ)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "도쿄증권거래소 6915",
+        "stock_code":  "",
+        "listed_text":  "도쿄증권거래소 6915",
+        "hq":  "일본 도쿄",
+        "overseas":  "베트남(Chiyoda Integre Vietnam), 중국, 멕시코 등",
+        "business":  "폼·부직포·양면테이프 등 소프트 소재 정밀 가공",
+        "founded":  "1955",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "sourceready.com; mexicoindustry.com 브로슈어",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "치요다 인테그레",
+                                         "Chiyoda Integre",
+                                         "千代田インテグレ"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+                                         "치요다화공",
+                                         "치요다구"
+                                     ]
+                     },
+        "langs":  [
+                      "ja",
+                      "en"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c08",
+        "no":  8,
+        "name":  "씨엠에스(CMS)",
+        "excel_name":  "CMS",
+        "legal_name":  "(주)씨엠에스 (C.M.S Co., Ltd.)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경기 군포",
+        "overseas":  "CMS VINA(베트남 하노이), SSJ Advanced Materials(안성)",
+        "business":  "컨버팅 테이프, 스플라이싱·이너 테이프, 보호필름, 인쇄·QR·보안 라벨 (반도체·자동차·IT기기)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://www.cmsbando.com/",
+        "sources":  "https://www.cmsbando.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "씨엠에스",
+                                         "CMS VINA"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "라벨",
+                                         "필름",
+                                         "베트남",
+                                         "군포"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c09",
+        "no":  9,
+        "name":  "유아이엘",
+        "excel_name":  "UIL",
+        "legal_name":  "(주)유아이엘",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "049520",
+        "listed_text":  "KOSDAQ 049520",
+        "hq":  "경기 파주",
+        "overseas":  "베트남(2010), 인도, 중국",
+        "business":  "휴대폰 키버튼·금속부품·방수/방열 부자재, 전장·전자담배 부품",
+        "founded":  "1982",
+        "finance_note":  "매출 약 527억(연도 미상)",
+        "homepage":  "",
+        "sources":  "thevc.kr/uil; 서울신문 2026.03.13",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "유아이엘"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c11",
+        "no":  11,
+        "name":  "현정",
+        "excel_name":  "현정",
+        "legal_name":  "현정 (HYUN JUNG)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차의 2차 타발",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "모바일·디스플레이·자동차·프린터용 부품 (타발)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://hyunjungkr.quv.kr/",
+        "sources":  "https://hyunjungkr.quv.kr/",
+        "note":  "사용자 제공 홈페이지로 확정 (상세 정보 추가 확인 예정)",
+        "keywords":  {
+                         "queries":  [
+                                         "현정",
+                                         "HYUN JUNG"
+                                     ],
+                         "require":  [
+                                         "타발",
+                                         "테이프",
+                                         "모바일",
+                                         "디스플레이",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c14",
+        "no":  14,
+        "name":  "티앤디테크",
+        "excel_name":  "T\u0026D",
+        "legal_name":  "(주)티앤디테크",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 직납 1차의 2차 타발 / 액세서리 타발",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경기 수원 영통구",
+        "overseas":  "-",
+        "business":  "터치스크린·LCD·FPCB용 부품, 메탈시트, 에어벤트 (소재 가공)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://tdtech.co.kr/",
+        "sources":  "http://tdtech.co.kr/",
+        "note":  "사용자 제공 홈페이지로 확정, 대표 이경진·박석효",
+        "keywords":  {
+                         "queries":  [
+                                         "티앤디테크",
+                                         "T\u0026D TECH"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c15",
+        "no":  15,
+        "name":  "인탑스",
+        "excel_name":  "인탑스",
+        "legal_name":  "(주)인탑스",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(사출사)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "049070",
+        "listed_text":  "KOSDAQ 049070",
+        "hq":  "경기 안양",
+        "overseas":  "인탑스베트남(하노이, 지분 51%)",
+        "business":  "IT기기·가전 외장부품(케이스) 사출, EMS·자동차부품·로봇 확대",
+        "founded":  "-",
+        "finance_note":  "2025 영업적자 약 113억(하노이 공장 수율), 동남아 매출 비중 약 70%",
+        "homepage":  "",
+        "sources":  "thevc.kr/intops; 증권 리포트(2026.08)",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "인탑스",
+                                         "Intops"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c16",
+        "no":  16,
+        "name":  "모베이스",
+        "excel_name":  "모베이스",
+        "legal_name":  "(주)모베이스",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(사출사)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "101330",
+        "listed_text":  "KOSDAQ 101330",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "삼성 휴대폰 케이스 → 자동차부품(모베이스전자) 확대, 휴대폰 비중 약 15.7%",
+        "founded":  "-",
+        "finance_note":  "연결매출 1조원대, 2026.12 썬스타 매각",
+        "homepage":  "",
+        "sources":  "ibtomato.com 20290 (2026.12.02)",
+        "note":  "자회사 모베이스전자도 함께 추적할지 결정 필요",
+        "keywords":  {
+                         "queries":  [
+                                         "모베이스"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c17",
+        "no":  17,
+        "name":  "삼광",
+        "excel_name":  "삼광",
+        "legal_name":  "(주)삼광",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(사출사)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경북 경산 진량읍",
+        "overseas":  "삼광비나(베트남, 2018 준공)",
+        "business":  "휴대폰·자동차·전자 플라스틱 사출 (1998 삼성 무선 협력사 등록)",
+        "founded":  "2000 (법인 설립)",
+        "finance_note":  "2024 매출 약 3,645억",
+        "homepage":  "",
+        "sources":  "jobplanet.co.kr 삼광",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "삼광"
+                                     ],
+                         "require":  [
+                                         "사출",
+                                         "휴대폰",
+                                         "삼광비나",
+                                         "경산",
+                                         "삼성"
+                                     ],
+                         "exclude":  [
+                                         "삼광정밀",
+                                         "삼광글라스",
+                                         "삼광유리",
+                                         "삼광의료재단"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c18",
+        "no":  18,
+        "name":  "이랜텍",
+        "excel_name":  "이렌텍",
+        "legal_name":  "(주)이랜텍 (Elentec)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(사출사)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "054210",
+        "listed_text":  "KOSDAQ 054210",
+        "hq":  "-",
+        "overseas":  "베트남 하노이(2010), 호치민(2015), EVE(2017)",
+        "business":  "휴대폰 케이스, 소형 배터리팩",
+        "founded":  "1978 (삼일정공사)",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "thevc.kr/elentec; 증권 리포트(2026.08.10)",
+        "note":  "엑셀 표기 \"이렌텍\" → 정식명 \"이랜텍\" (사용자 확인)",
+        "keywords":  {
+                         "queries":  [
+                                         "이랜텍",
+                                         "Elentec"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+                                         "이랜드"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c21",
+        "no":  21,
+        "name":  "VITALINK",
+        "excel_name":  "VITALINK",
+        "legal_name":  "维达力 Vitalink (중국 선전)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(백커버)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "추정",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "중국 선전",
+        "overseas":  "-",
+        "business":  "스마트폰 커버글라스·백커버",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "-",
+        "note":  "중국 법인명 확인 요청",
+        "keywords":  {
+                         "queries":  [
+                                         "Vitalink",
+                                         "维达力"
+                                     ],
+                         "require":  [
+                                         "glass",
+                                         "cover",
+                                         "Samsung",
+                                         "玻璃",
+                                         "盖板",
+                                         "三星",
+                                         "커버글라스",
+                                         "삼성"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "zh",
+                      "en"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c22",
+        "no":  22,
+        "name":  "BIEL CRYSTAL",
+        "excel_name":  "BIEL CRYSTAL",
+        "legal_name":  "Biel Crystal Manufactory Ltd. (伯恩光学)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 비직납(백커버)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "홍콩 / 중국 후이저우",
+        "overseas":  "베트남 하이즈엉(2025 가동), 하이퐁 차량용 라인(2026 예정)",
+        "business":  "스마트폰 커버글라스(애플 공급), 차량용 커버글라스·디스플레이 모듈",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "prnewswire.com Biel Crystal Vietnam",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "Biel Crystal",
+                                         "伯恩光学"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "zh",
+                      "en"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c23",
+        "no":  23,
+        "name":  "캠시스",
+        "excel_name":  "캠시스",
+        "legal_name":  "(주)캠시스",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 캠모듈",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "050110",
+        "listed_text":  "KOSDAQ 050110",
+        "hq":  "-",
+        "overseas":  "베트남 캠시스글로벌(구 캠시스비나)",
+        "business":  "스마트폰 카메라모듈 (삼성 MX 1차), 바이오센서 모듈",
+        "founded":  "-",
+        "finance_note":  "2026 흑자전환 보도",
+        "homepage":  "",
+        "sources":  "mt.co.kr 2026.07.23; MTN 2023.12.11",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "캠시스",
+                                         "Cammsys"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c24",
+        "no":  24,
+        "name":  "나무가",
+        "excel_name":  "나무가",
+        "legal_name":  "(주)나무가",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 캠모듈",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "190510",
+        "listed_text":  "KOSDAQ 190510",
+        "hq":  "경기 성남",
+        "overseas":  "베트남 법인",
+        "business":  "스마트폰 카메라모듈, 3D 센싱 모듈",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "(검색 미노출, 공시로 검증 예정)",
+        "note":  "DART로 검증 예정",
+        "keywords":  {
+                         "queries":  [
+                                         "나무가",
+                                         "Namuga"
+                                     ],
+                         "require":  [
+                                         "카메라",
+                                         "모듈",
+                                         "삼성",
+                                         "실적",
+                                         "주가"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c27",
+        "no":  27,
+        "name":  "부전전자",
+        "excel_name":  "부전",
+        "legal_name":  "부전전자 (추정)",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 액세서리(버즈, 워치)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "추정",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "음향부품(리시버·스피커) 추정",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "-",
+        "note":  "정식 법인명 확인 요청",
+        "keywords":  {
+                         "queries":  [
+                                         "부전전자"
+                                     ],
+                         "require":  [
+                                         "스피커",
+                                         "버즈",
+                                         "음향",
+                                         "삼성"
+                                     ],
+                         "exclude":  [
+                                         "부전역",
+                                         "부전동",
+                                         "부전시장"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c28",
+        "no":  28,
+        "name":  "알머스",
+        "excel_name":  "알머스",
+        "legal_name":  "(주)알머스",
+        "segment":  "SCM",
+        "position":  "무선 \u003e 액세서리(버즈, 워치)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "충남 아산",
+        "overseas":  "베트남 생산기지",
+        "business":  "TWS 이어폰·스마트워치 사운드 부품 (삼성전자 공급)",
+        "founded":  "1998",
+        "finance_note":  "직원 약 83명",
+        "homepage":  "",
+        "sources":  "thevc.kr/almus; wanted.co.kr",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "알머스"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c30",
+        "no":  30,
+        "name":  "비에이치",
+        "excel_name":  "BH플렉스",
+        "legal_name":  "(주)비에이치",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSPI",
+        "stock_code":  "090460",
+        "listed_text":  "KOSPI 090460",
+        "hq":  "인천",
+        "overseas":  "베트남 법인, 자회사 디케이티(베트남 공장 투자)",
+        "business":  "FPCB(스마트폰·디스플레이), 전장(차량 무선충전)",
+        "founded":  "-",
+        "finance_note":  "2025 연결매출 약 1조 7,930억",
+        "homepage":  "",
+        "sources":  "증권 리포트(pstatic); ibtomato.com 14686",
+        "note":  "엑셀 표기 \"BH플렉스\" → 정식명 \"비에이치\" (사용자 확인)",
+        "keywords":  {
+                         "queries":  [
+                                         "비에이치"
+                                     ],
+                         "require":  [
+                                         "FPCB",
+                                         "연성회로",
+                                         "디스플레이",
+                                         "삼성",
+                                         "애플",
+                                         "기판"
+                                     ],
+                         "exclude":  [
+                                         "비에이치아이",
+                                         "BHI"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c31",
+        "no":  31,
+        "name":  "에스아이플렉스",
+        "excel_name":  "SI플렉스",
+        "legal_name":  "(주)에스아이플렉스",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "베트남 미확인",
+        "business":  "카메라·디스플레이 FPCB, 모듈 조립까지 수직계열화",
+        "founded":  "약 1988",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "jobplanet.co.kr 66096; thevc.kr/siflex",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "에스아이플렉스",
+                                         "SI FLEX"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c32",
+        "no":  32,
+        "name":  "인터플렉스",
+        "excel_name":  "인터",
+        "legal_name":  "(주)인터플렉스",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSPI",
+        "stock_code":  "051370",
+        "listed_text":  "KOSPI 051370",
+        "hq":  "경기 안산",
+        "overseas":  "베트남 법인",
+        "business":  "RFPCB, OLED용 FPCB (영풍그룹)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "alphasquare.co.kr 테마",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "인터플렉스",
+                                         "Interflex"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c33",
+        "no":  33,
+        "name":  "뉴플렉스",
+        "excel_name":  "뉴플렉스",
+        "legal_name":  "(주)뉴플렉스",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "085670",
+        "listed_text":  "KOSDAQ 085670",
+        "hq":  "경기 안산",
+        "overseas":  "베트남 법인",
+        "business":  "FPCB",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "komachine.com newflextechnology",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "뉴플렉스",
+                                         "Newflex"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c34",
+        "no":  34,
+        "name":  "드림텍",
+        "excel_name":  "드림텍",
+        "legal_name":  "(주)드림텍",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSPI",
+        "stock_code":  "192650",
+        "listed_text":  "KOSPI 192650",
+        "hq":  "경기 성남",
+        "overseas":  "인도·베트남",
+        "business":  "스마트폰 PBA 모듈, 바이오센서, 카메라모듈, 메모리 모듈(신규)",
+        "founded":  "1998",
+        "finance_note":  "2025 3Q 누적 매출 비중 IMC 46%, BHC 16%, CCM 38%",
+        "homepage":  "",
+        "sources":  "thevc.kr/dreamtech; 증권 리포트(2025.11.21)",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "드림텍",
+                                         "Dreamtech"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c35",
+        "no":  35,
+        "name":  "파트론",
+        "excel_name":  "파트론",
+        "legal_name":  "(주)파트론",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "091700",
+        "listed_text":  "KOSDAQ 091700",
+        "hq":  "경기 화성",
+        "overseas":  "베트남·인도",
+        "business":  "카메라모듈, 센서, 안테나 등",
+        "founded":  "2003",
+        "finance_note":  "2025 매출 약 1.3조",
+        "homepage":  "",
+        "sources":  "thevc.kr/partron; newsis 2026.01.02",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "파트론",
+                                         "Partron"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c36",
+        "no":  36,
+        "name":  "SY테크",
+        "excel_name":  "SY테크",
+        "legal_name":  "SY TECH (에스와이테크)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "글로벌 네트워크 보유",
+        "business":  "산업용 테이프 형상가공(동박, 포론, 양·단면, 도전성, 열융착), 방수용 열융착 원단, 복합 적층 연배열 컨버팅",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://www.tapesytech.com/",
+        "sources":  "http://www.tapesytech.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "SY테크",
+                                         "SY TECH",
+                                         "에스와이테크"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "컨버팅",
+                                         "열융착",
+                                         "방수"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c37",
+        "no":  37,
+        "name":  "GSR코리아",
+        "excel_name":  "GSR",
+        "legal_name":  "지에스알코리아(주) (GSR KOREA)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 2차 / 폴더블 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "글로벌 네트워크 보유",
+        "business":  "컨버팅 사업 + 코팅 사업 (공정용·EMI·방수·방열·고정용·재작업용 테이프) ※ 코팅 보유로 대현 경쟁 성격 있음",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://www.e-gsr.com/",
+        "sources":  "https://www.e-gsr.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "지에스알코리아",
+                                         "GSR KOREA"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "코팅",
+                                         "컨버팅",
+                                         "EMI",
+                                         "방수",
+                                         "방열"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c38",
+        "no":  38,
+        "name":  "테크온",
+        "excel_name":  "테크온",
+        "legal_name":  "테크온 (TECH-ON)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "컨버팅(타발) — 홈페이지 보안 페이지로 상세 미확인",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://tech-on.kr/",
+        "sources":  "http://tech-on.kr/",
+        "note":  "사용자 제공 홈페이지로 확정 (홈페이지 자동 확인 차단, 상세 추가 확인 예정)",
+        "keywords":  {
+                         "queries":  [
+                                         "테크온",
+                                         "TECH-ON"
+                                     ],
+                         "require":  [
+                                         "타발",
+                                         "테이프",
+                                         "컨버팅",
+                                         "FPCB"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c40",
+        "no":  40,
+        "name":  "AD플러스",
+        "excel_name":  "AD플러스",
+        "legal_name":  "ADPLUS Inc. (애드플러스)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "베트남 생산기지",
+        "business":  "기능성 복합 테이프 가공, RFID/NFC 안테나 모듈, FPCB용 커버레이·접착시트",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "ees-europe.com adplus-inc",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "애드플러스",
+                                         "ADPLUS",
+                                         "AD플러스"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "FPCB",
+                                         "안테나",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c42",
+        "no":  42,
+        "name":  "누리텍코리아",
+        "excel_name":  "누리테크",
+        "legal_name":  "(주)누리텍코리아",
+        "segment":  "SCM",
+        "position":  "SDC \u003e PCB 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "추정",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경기 수원 권선구",
+        "overseas":  "-",
+        "business":  "휴대폰·LCD 부품용 점착 테이프류",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "ifactoryhub.com 핸드폰 공장 리스트",
+        "note":  "확인 요청",
+        "keywords":  {
+                         "queries":  [
+                                         "누리텍코리아",
+                                         "누리테크"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "휴대폰",
+                                         "타발"
+                                     ],
+                         "exclude":  [
+                                         "누리텔레콤"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c46",
+        "no":  46,
+        "name":  "삼주비나",
+        "excel_name":  "삼주",
+        "legal_name":  "SAMJU VINA (삼주비나, 베트남)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 직납 1차 / 폴더블 2차 / OCA 2차(3M)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "베트남",
+        "overseas":  "베트남 법인",
+        "business":  "디스플레이용 타발 (SDC 직납, 3M OCA 타발)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://www.facebook.com/samjuvina/",
+        "sources":  "https://www.facebook.com/samjuvina/",
+        "note":  "사용자 제공 페이스북 페이지로 확정 (공식 홈페이지 없음)",
+        "keywords":  {
+                         "queries":  [
+                                         "삼주비나",
+                                         "SAMJU VINA"
+                                     ],
+                         "require":  [
+                                         "타발",
+                                         "테이프",
+                                         "디스플레이",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+                                         "삼주기계"
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c47",
+        "no":  47,
+        "name":  "CDL(智动力)",
+        "excel_name":  "CDL",
+        "legal_name":  "深圳市智动力精密技术股份有限公司 (Shenzhen China Dragon Precision Tech)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "선전증권거래소 300686",
+        "stock_code":  "",
+        "listed_text":  "선전증권거래소 300686",
+        "hq":  "중국 선전",
+        "overseas":  "베트남, 동관, 한국 자회사 / 직원 약 4,000명",
+        "business":  "모바일·태블릿 기능성 부품(다이커팅), 구조 부품, 광학 부품",
+        "founded":  "2004",
+        "finance_note":  "-",
+        "homepage":  "http://www.szcdl.com/",
+        "sources":  "http://www.szcdl.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "智动力",
+                                         "지동력",
+                                         "즈둥리"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "zh",
+                      "en"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c48",
+        "no":  48,
+        "name":  "동성테크",
+        "excel_name":  "동성",
+        "legal_name":  "(주)동성테크",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 직납 1차 / OCA 2차(3M)",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경기 화성 동탄산단",
+        "overseas":  "-",
+        "business":  "디스플레이용 정밀 타발(슬리팅·다단 타발·컷팅) 가공",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://www.dongsungtech.com/",
+        "sources":  "http://www.dongsungtech.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "동성테크"
+                                     ],
+                         "require":  [
+                                         "타발",
+                                         "테이프",
+                                         "디스플레이",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+                                         "동성화인텍",
+                                         "동성제약",
+                                         "동성케미컬"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c49",
+        "no":  49,
+        "name":  "이에스디웍",
+        "excel_name":  "ESD WORK",
+        "legal_name":  "(주)이에스디웍 (ESD Work)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 직납 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "경기 화성",
+        "overseas":  "해외법인 있음",
+        "business":  "정전기 방지·방열 소재 (전자·자동차·반도체·배터리)",
+        "founded":  "1999",
+        "finance_note":  "직원 약 180명",
+        "homepage":  "",
+        "sources":  "jobploy.kr esd-works; panjiva",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "이에스디웍",
+                                         "ESD WORK"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c50",
+        "no":  50,
+        "name":  "파인엠텍",
+        "excel_name":  "파인MS",
+        "legal_name":  "(주)파인엠텍",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 폴더블 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "441270",
+        "listed_text":  "KOSDAQ 441270",
+        "hq":  "경기 안양",
+        "overseas":  "-",
+        "business":  "폴더블 내장 힌지(메탈 플레이트), 전장 부품",
+        "founded":  "2022 (분할 신설)",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "thevc.kr/finem-tec; fnnews 2025.07.15",
+        "note":  "엑셀 \"파인MS\" → \"파인엠텍\" (사용자 확인)",
+        "keywords":  {
+                         "queries":  [
+                                         "파인엠텍",
+                                         "Fine M-Tec"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+                                         "파인테크닉스"
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c51",
+        "no":  51,
+        "name":  "넥스플러스",
+        "excel_name":  "넥스플러스",
+        "legal_name":  "넥스플러스 (NEXPLUS)",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 폴더블 1차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "국내·미국·중국 사업장",
+        "business":  "수소연료전지·전기차 배터리 부품, 모듈 부품 (폴더블 부품)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://nexplus.co.kr/",
+        "sources":  "https://nexplus.co.kr/",
+        "note":  "사용자 제공 홈페이지로 확정 (홈페이지상 주력은 친환경차 부품)",
+        "keywords":  {
+                         "queries":  [
+                                         "넥스플러스",
+                                         "NEXPLUS"
+                                     ],
+                         "require":  [
+                                         "폴더블",
+                                         "디스플레이",
+                                         "부품",
+                                         "배터리",
+                                         "연료전지"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c53",
+        "no":  53,
+        "name":  "예선테크",
+        "excel_name":  "예선테크",
+        "legal_name":  "(주)예선테크",
+        "segment":  "SCM",
+        "position":  "SDC \u003e 폴더블 2차",
+        "region":  "",
+        "nationality":  "",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장(IR 자료 공개)",
+        "hq":  "-",
+        "overseas":  "-",
+        "business":  "디스플레이용 기능성 점착소재: OLED 본딩테이프, 폼·가스켓 패드, 보호필름, 차량용 보호테이프",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "thevc.kr/yesuntech; irgo.co.kr",
+        "note":  "대현과 경쟁하는 제품군 보유",
+        "keywords":  {
+                         "queries":  [
+                                         "예선테크"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c55",
+        "no":  55,
+        "name":  "DYT",
+        "excel_name":  "DYT",
+        "legal_name":  "DYT (동관 영우 계열)",
+        "segment":  "경쟁사",
+        "position":  "박닌(박장) · 중국계",
+        "region":  "박닌(박장)",
+        "nationality":  "중국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "베트남 박닌(박장) / 중국 동관",
+        "overseas":  "공장 다수(중국·베트남)",
+        "business":  "전자기기용 점착 테이프·필름 (디스플레이·모바일·태블릿·노트북·TV용)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://www.dyt-global.com/",
+        "sources":  "http://www.dyt-global.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "DYT"
+                                     ],
+                         "require":  [
+                                         "tape",
+                                         "film",
+                                         "adhesive",
+                                         "胶带",
+                                         "薄膜",
+                                         "băng dính",
+                                         "테이프",
+                                         "필름",
+                                         "점착",
+                                         "디스플레이",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "zh",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c56",
+        "no":  56,
+        "name":  "진양MTS",
+        "excel_name":  "진양MTS",
+        "legal_name":  "(주)진양엠티에스",
+        "segment":  "경쟁사",
+        "position":  "박닌(박장) · 한국계",
+        "region":  "박닌(박장)",
+        "nationality":  "한국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "본사 경기 화성 동탄 / 베트남 박닌(박장)",
+        "overseas":  "베트남 법인",
+        "business":  "차광·보호용 점착·초박막·무기재·PET·금속 테이프, 클린룸 코팅라인",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "chemknock.co.kr jymts",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "진양MTS",
+                                         "진양엠티에스"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c57",
+        "no":  57,
+        "name":  "애니원",
+        "excel_name":  "애니원",
+        "legal_name":  "(주)애니원 / ANYONE VINA",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 한국계",
+        "region":  "박닌",
+        "nationality":  "한국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "본사 충남 천안 / 베트남 박닌(2018 설립·가동)",
+        "overseas":  "베트남 법인",
+        "business":  "스마트폰 방수테이프, OLED 충격흡수 폼, 광학테이프, SDC OLED 보호필름(2020~)",
+        "founded":  "2010",
+        "finance_note":  "2025 매출 약 398억",
+        "homepage":  "",
+        "sources":  "jobkorea.co.kr 180089; incruit; bacninh.gov.vn",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "애니원",
+                                         "ANYONE VINA"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "필름",
+                                         "베트남",
+                                         "박닌",
+                                         "천안"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c58",
+        "no":  58,
+        "name":  "ICH (아이씨에이치)",
+        "excel_name":  "ICH CUBE",
+        "legal_name":  "(주)아이씨에이치 / 베트남 법인 ICH CUBE VIETNAM",
+        "segment":  "경쟁사",
+        "position":  "박닌(박장) · 한국계",
+        "region":  "박닌(박장)",
+        "nationality":  "한국계",
+        "status":  "확실",
+        "market":  "KOSDAQ",
+        "stock_code":  "368600",
+        "listed_text":  "KOSDAQ 368600",
+        "hq":  "본사 경기 군포 (당정동)",
+        "overseas":  "베트남 박닌(박장) ICH CUBE VIETNAM(2017) · 인도 CH Component · 국내 화성·안산",
+        "business":  "IT용 아크릴 점착테이프, 실리콘 보호필름, MFA(필름형 안테나), PU·아크릴 폼, EMI 가스켓·도전성 테이프, 방열 소재",
+        "founded":  "2012 (베트남 법인 2017)",
+        "finance_note":  "-",
+        "homepage":  "https://www.ch-ich.com",
+        "sources":  "ch-ich.com; thevc.kr/ich; mt.co.kr 2026.07.03",
+        "note":  "-",
+        "keywords":  {
+                         "queries":  [
+                                         "아이씨에이치",
+                                         "ICH CUBE"
+                                     ],
+                         "require":  [
+
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "01302853",
+        "dart_names":  [
+                           "아이씨에이치"
+                       ]
+    },
+    {
+        "id":  "c61",
+        "no":  61,
+        "name":  "오성알에프",
+        "excel_name":  "O SUNG",
+        "legal_name":  "(주)오성알에프 (오성페이퍼 계열)",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 한국계",
+        "region":  "박닌",
+        "nationality":  "한국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "베트남 박닌",
+        "business":  "특수 산업용 테이프, 크린룸용 이형필름, 불소·대전·OCA 필름 ((F)PCB·모바일·자동차용)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "https://www.osungpaper.co.kr/osungrf/",
+        "sources":  "https://www.osungpaper.co.kr/osungrf/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "오성알에프",
+                                         "O SUNG VINA"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "필름",
+                                         "이형",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+                                         "오성첨단소재"
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c62",
+        "no":  62,
+        "name":  "DING YI(东溢)",
+        "excel_name":  "DING YI",
+        "legal_name":  "Guangdong Dongyi New Materials Technology Co., Ltd. (广东东溢新材料)",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 중국계",
+        "region":  "박닌",
+        "nationality":  "중국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "중국 광둥 중산",
+        "overseas":  "베트남 박닌",
+        "business":  "FPC·TP 소재, 패키징 소재, 칩 공정 소재, 광학·PEN·CPI 소재",
+        "founded":  "2001",
+        "finance_note":  "-",
+        "homepage":  "https://www.dongyi.com.cn/",
+        "sources":  "https://www.dongyi.com.cn/",
+        "note":  "사용자 제공 홈페이지로 확정 (엑셀 표기 DING YI = 东溢)",
+        "keywords":  {
+                         "queries":  [
+                                         "东溢",
+                                         "DING YI"
+                                     ],
+                         "require":  [
+                                         "film",
+                                         "tape",
+                                         "material",
+                                         "薄膜",
+                                         "胶带",
+                                         "材料",
+                                         "phim",
+                                         "băng dính",
+                                         "필름",
+                                         "테이프",
+                                         "소재",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "zh",
+                      "en",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c63",
+        "no":  63,
+        "name":  "SN HITEC",
+        "excel_name":  "SN HITEC",
+        "legal_name":  "SN HITEC VINA Co., Ltd.",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 한국계",
+        "region":  "박닌",
+        "nationality":  "한국계",
+        "status":  "추정",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "-",
+        "hq":  "베트남 박닌",
+        "overseas":  "-",
+        "business":  "데코필름, 이형(비점착) 필름 롤, 아크릴 수지 (무역 데이터 기준)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "en.52wmb.com supplier 69377584",
+        "note":  "한국 본사 존재 여부 확인 요청",
+        "keywords":  {
+                         "queries":  [
+                                         "SN HITEC",
+                                         "에스엔하이텍"
+                                     ],
+                         "require":  [
+                                         "박닌",
+                                         "필름",
+                                         "테이프"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c65",
+        "no":  65,
+        "name":  "ESD KOREA",
+        "excel_name":  "ESD KOREA",
+        "legal_name":  "(주)이에스디코리아 (추정)",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 한국계",
+        "region":  "박닌",
+        "nationality":  "한국계",
+        "status":  "추정",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "본사 경남 김해 / 베트남 박닌",
+        "overseas":  "-",
+        "business":  "산업용 점착테이프 (1982 유리섬유 테이프 국산화)",
+        "founded":  "1987",
+        "finance_note":  "-",
+        "homepage":  "",
+        "sources":  "jobploy.kr esd-korea; incruit 19735440",
+        "note":  "베트남 법인 확인 요청",
+        "keywords":  {
+                         "queries":  [
+                                         "이에스디코리아",
+                                         "ESD KOREA"
+                                     ],
+                         "require":  [
+                                         "테이프",
+                                         "박닌",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c66",
+        "no":  66,
+        "name":  "운경전자(Yunqi)",
+        "excel_name":  "운경전자",
+        "legal_name":  "Suzhou Yunqi Adhesive Products Co., Ltd. (苏州运淇)",
+        "segment":  "경쟁사",
+        "position":  "박닌 · 중국계",
+        "region":  "박닌",
+        "nationality":  "중국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "중국 쑤저우(생산)",
+        "overseas":  "베트남 박닌(창고)",
+        "business":  "산업용 테이프, 양면테이프, 핫멜트 접착필름, 내열 절연 테이프",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://www.yunqitape.com/",
+        "sources":  "http://www.yunqitape.com/",
+        "note":  "사용자 제공 홈페이지로 확정",
+        "keywords":  {
+                         "queries":  [
+                                         "운경전자",
+                                         "运淇",
+                                         "Yunqi"
+                                     ],
+                         "require":  [
+                                         "tape",
+                                         "adhesive",
+                                         "胶带",
+                                         "胶粘",
+                                         "băng dính",
+                                         "테이프",
+                                         "필름",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "zh",
+                      "en",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    },
+    {
+        "id":  "c70",
+        "no":  70,
+        "name":  "켐코스",
+        "excel_name":  "캠코스",
+        "legal_name":  "(주)켐코스 (CHEMCOS)",
+        "segment":  "경쟁사",
+        "position":  "빈푹 · 한국계",
+        "region":  "빈푹",
+        "nationality":  "한국계",
+        "status":  "확실",
+        "market":  "",
+        "stock_code":  "",
+        "listed_text":  "비상장",
+        "hq":  "-",
+        "overseas":  "베트남 빈푹",
+        "business":  "스마트폰·디스플레이 고기능성 필름, 특수테이프, 코팅 솔루션 (모바일·TV·반도체·차량)",
+        "founded":  "-",
+        "finance_note":  "-",
+        "homepage":  "http://www.chemcos.com/",
+        "sources":  "http://www.chemcos.com/",
+        "note":  "사용자 제공 홈페이지로 확정 (엑셀 표기 \"캠코스\" → 정식 \"켐코스\")",
+        "keywords":  {
+                         "queries":  [
+                                         "켐코스",
+                                         "CHEMCOS"
+                                     ],
+                         "require":  [
+                                         "필름",
+                                         "테이프",
+                                         "코팅",
+                                         "베트남"
+                                     ],
+                         "exclude":  [
+
+                                     ]
+                     },
+        "langs":  [
+                      "ko",
+                      "vi"
+                  ],
+        "dart_corp_code":  "",
+        "dart_names":  [
+
+                       ]
+    }
+]

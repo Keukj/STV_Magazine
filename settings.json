@@ -1,0 +1,39 @@
+{
+  "site_title": "DAILY ST",
+  "site_url": "",
+  "timezone": "Asia/Seoul",
+  "news": {
+    "lookback_days": 2,
+    "first_run_lookback_days": 30,
+    "max_items_per_query": 40,
+    "editions": {
+      "ko": { "hl": "ko", "gl": "KR", "ceid": "KR:ko" },
+      "en": { "hl": "en-US", "gl": "US", "ceid": "US:en" },
+      "vi": { "hl": "vi", "gl": "VN", "ceid": "VN:vi" },
+      "zh": { "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans" },
+      "ja": { "hl": "ja", "gl": "JP", "ceid": "JP:ja" }
+    },
+    "report_query_suffix": "(목표주가 OR 리포트 OR 투자의견 OR 증권)"
+  },
+  "dedupe": {
+    "window_days": 3,
+    "title_similarity": 0.55
+  },
+  "types": [
+    { "id": "disclosure", "label": "공시", "keywords": [] },
+    { "id": "report", "label": "리포트", "keywords": ["목표주가", "투자의견", "리포트", "매수 유지", "Buy", "커버리지", "프리뷰", "리뷰"] },
+    { "id": "earnings", "label": "실적", "keywords": ["실적", "매출", "영업이익", "순이익", "분기", "흑자", "적자", "어닝", "잠정", "revenue", "profit", "doanh thu", "lợi nhuận", "营收", "净利润", "业绩"] },
+    { "id": "order", "label": "수주", "keywords": ["수주", "공급계약", "납품", "공급 확대", "공급사", "단독 공급", "계약 체결", "contract", "supply", "hợp đồng", "订单", "供应"] },
+    { "id": "invest", "label": "증설·투자", "keywords": ["증설", "투자", "신공장", "공장", "준공", "착공", "설비", "법인 설립", "인수", "M&A", "합병", "지분", "expansion", "factory", "plant", "investment", "nhà máy", "đầu tư", "扩产", "投资", "工厂", "收购"] },
+    { "id": "patent", "label": "특허", "keywords": ["특허", "patent", "专利", "bằng sáng chế", "sáng chế"] },
+    { "id": "people", "label": "인사·기타", "keywords": [] }
+  ],
+  "dart": {
+    "disclosure_lookback_days": 3,
+    "finance_year": "auto"
+  },
+  "retention": {
+    "display_default_days": 90,
+    "keep_all": true
+  }
+}

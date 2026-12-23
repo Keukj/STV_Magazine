@@ -1,4 +1,4 @@
-# STV Magazine
+# DAILY ST
 
 삼성 공급망(SCM) 업체와 베트남 경쟁사의 뉴스·공시·증권가 소식을 매일 아침 한 화면에 모아 보는 사이트입니다.
 
@@ -21,7 +21,7 @@
 
 ## 처음 설정 (한 번만)
 
-1. **저장소 만들기**: GitHub에서 `New repository` → 이름 `stv-magazine` → **Public** → Create.
+1. **저장소 만들기**: GitHub에서 `New repository` → 이름 `STV_Magazine` → **Public** → Create.
    (무료 계정에서 Pages를 쓰려면 Public이어야 합니다. 업체 목록과 검색어가 공개되며, 내부 정보는 들어 있지 않습니다.)
 2. **파일 올리기**: 저장소 화면의 `uploading an existing file` → 이 폴더 안의 내용 전체를 끌어다 놓기 → Commit.
    `.github` 폴더가 함께 올라갔는지 확인하세요 (숨김 폴더라 빠지기 쉽습니다).
@@ -34,8 +34,8 @@
    | `TELEGRAM_CHAT_ID` | 브리핑 받을 채팅방 ID |
    | `KIPRIS_API_KEY` | (나중에) KIPRIS 승인 후 |
 4. **Pages 켜기**: `Settings → Pages → Build and deployment → Source: GitHub Actions`.
-5. **첫 실행**: `Actions → STV Magazine 일일 업데이트 → Run workflow`.
-   첫 실행은 최근 30일치를 모아서 10~20분 걸립니다. 끝나면 `https://<아이디>.github.io/stv-magazine/` 에서 확인.
+5. **첫 실행**: `Actions → DAILY ST 일일 업데이트 → Run workflow`.
+   첫 실행은 최근 30일치를 모아서 10~20분 걸립니다. 끝나면 `https://keukj.github.io/STV_Magazine/` 에서 확인.
 
 ## 운영
 
