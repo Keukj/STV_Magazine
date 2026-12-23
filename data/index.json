@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-23T07:01+09:00",
+ "run_at": "2026-12-23T18:28+09:00",
  "run_date": "2026-12-23",
- "new_count": 5,
- "total": 168,
+ "new_count": 1,
+ "total": 169,
  "months": [
   {
    "month": "2026-12",
-   "count": 110,
+   "count": 111,
    "file": "items/2026-12.json"
   },
   {
