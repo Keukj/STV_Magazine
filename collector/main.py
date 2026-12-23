@@ -1,4 +1,4 @@
-"""STV Magazine 일일 수집 실행.
+"""DAILY ST 일일 수집 실행.
 
 사용법:
   python -m collector.main                # 전체 실행 (수집 + 저장 + 텔레그램)
@@ -138,7 +138,7 @@ def build_telegram(run_dt, new_items, companies_by_id, settings, site_url):
         for it in new_items:
             cnt[labels.get(it["type"], "기타")] = cnt.get(labels.get(it["type"], "기타"), 0) + 1
         body = "• 오늘 신규 " + str(len(new_items)) + "건: " + ", ".join(f"{k} {v}" for k, v in cnt.items())
-    lines = [f"<b>📰 STV Magazine · {date_label} 아침 브리핑</b>", "", html.escape(body), ""]
+    lines = [f"<b>📰 DAILY ST · {date_label} 아침 브리핑</b>", "", html.escape(body), ""]
     top = (scm[:6] + comp[:4])
     if top:
         lines.append("<b>주요 소식</b>")

@@ -21,7 +21,7 @@ DATA_DIR = ROOT / "data"
 log = logging.getLogger("stv")
 
 _session = requests.Session()
-_session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; STV-Magazine/1.0)"})
+_session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; DAILY-ST/1.0)"})
 
 
 def setup_logging() -> None:
