@@ -1,4 +1,4 @@
-name: STV Magazine 일일 업데이트
+name: DAILY ST 일일 업데이트
 
 on:
   schedule:
@@ -84,7 +84,7 @@ jobs:
           if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
             curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
               --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
-              --data-urlencode "text=⚠️ STV Magazine 업데이트 실패. 확인: ${RUN_URL}" > /dev/null
+              --data-urlencode "text=⚠️ DAILY ST 업데이트 실패. 확인: ${RUN_URL}" > /dev/null
           fi
 
   deploy:
